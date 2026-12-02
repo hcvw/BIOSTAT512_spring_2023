@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptive",
+  "source_file": "code/1.Descriptive.sas",
+  "source_blob_sha": "99a01e228dfc80f1388d72f2849edb44e8c47b03",
+  "source_commit": "cafb8c465f1dadb1d372b39bc79c478b9944e2f6",
+  "notes": "Descriptive FREQ/MEANS macros (%cat, %num, %cat2, %num2) over the CABG data; 16 mock rows replace the Dropbox dataset, libname and ODS HTML paths made relative; analysis statements unchanged."
+}

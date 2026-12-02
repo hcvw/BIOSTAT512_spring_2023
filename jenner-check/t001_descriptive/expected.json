@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T05:14:04.977841Z",
+  "_captured_run_id": "r_bd1c5d3f0cf64006b362f46f00265a4c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set DROPBOX.CABG has 16 observations and 12 variables.",
+    "NOTE: The data set WORK.CABG has 16 observations and 14 variables.",
+    "NOTE: FORMAT race defined (6 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
