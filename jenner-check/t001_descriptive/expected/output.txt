@@ -1,0 +1,394 @@
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CABG              Observations          16
+                          Member Type          DATA                   Variables             14
+                          Engine               PARQUET                Indexes               0
+                          Created              12/02/2026 05:13:49    Deleted Observations  0
+                          Last Modified        12/02/2026 05:13:49    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+ Filename           /tmp/work/r_bd1c5d3f0cf64006b362f46f00265a4c/work/3945167f-315c-40d6-b470-a7baa60a08ff/cabg.parquet
+ Release Created    1.5.132
+ Host Created       LINUX
+ Inode Number       10643325
+ Access Permission  rw-r--r--
+ File Size (bytes)  8895
+
+
+                                       Alphabetic List of Variables and Attributes
+
+                                      #    Variable      Type    Len    Format
+
+                                      5    age           Num       8
+                                      9    cm_obese      Num       8    CM_OBESE.
+                                     12    dshospid      Num       8
+                                      6    female        Num       8    FEMALE.
+                                      4    hospN         Num       8
+                                      2    hosp_cntrl    Num       8    HOSP_CNTRL.
+                                      3    hosp_teach    Num       8    HOSP_TEACH.
+                                      1    id            Num       8
+                                     14    log_los       Num       8
+                                      7    los           Num       8
+                                     13    los_c         Num       8
+                                     10    pay1          Num       8    PAY.
+                                     11    race          Num       8    RACE.
+                                      8    wcharlsum     Num       8
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                           Cumulative    Cumulative
+                    hosp_cntrl                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    government, nonfederal               6       37.50             6        37.50
+                    nongovernment, nonprofit             5       31.25            11        68.75
+                    investor owned, for profit           5       31.25            16       100.00
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                    Cumulative    Cumulative
+                            hosp_teach     Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            teaching              9       56.25             9        56.25
+                            nonteaching           7       43.75            16       100.00
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     4
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : hospN
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           16     120.6250000      47.7798772      60.0000000     200.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     5
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : dshospid
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           16    1003.0625000       1.7689451    1001.0000000    1006.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     6
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : id
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           16       8.5000000       4.7609523       1.0000000      16.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     7
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : age
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           16      63.7500000       8.0622577      49.0000000      77.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              female    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              male             8       50.00             8        50.00
+                              female           8       50.00            16       100.00
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026     9
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : los
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           16       6.8750000       3.6855574       2.0000000      15.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    10
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : wcharlsum
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           16       2.0625000       1.5261608       0.0000000       5.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    11
+
+                                                   The FREQ Procedure
+
+                                                                    Cumulative    Cumulative
+                            cm_obese       Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            not present           9       56.25             9        56.25
+                            present               7       43.75            16       100.00
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    12
+
+                                                   The FREQ Procedure
+
+                                                                      Cumulative    Cumulative
+                         pay1                Frequency     Percent     Frequency      Percent
+                         ---------------------------------------------------------------------
+                         medicare                   6       37.50             6        37.50
+                         medicaid                   2       12.50             8        50.00
+                         private inc. HMO           6       37.50            14        87.50
+                         self pay                   1        6.25            15        93.75
+                         other                      1        6.25            16       100.00
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    13
+
+                                                   The FREQ Procedure
+
+                                                                           Cumulative    Cumulative
+                     race                         Frequency     Percent     Frequency      Percent
+                     ------------------------------------------------------------------------------
+                     white                               8       50.00             8        50.00
+                     black                               3       18.75            11        68.75
+                     hispanic                            2       12.50            13        81.25
+                     asian or pacific islander           1        6.25            14        87.50
+                     native american                     1        6.25            15        93.75
+                     other                               1        6.25            16       100.00
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    14
+
+                                                   The FREQ Procedure
+
+                                              Table of hosp_cntrl by los_c
+
+                                  hosp_cntrl                 los_c
+
+                                  Frequency                 |
+                                  Col Pct                   |       0|       1|  Total
+                                  --------------------------+--------+--------+
+                                  government, nonfederal    |      5 |      1 |      6
+                                                            |  45.45 |  20.00 |
+                                  --------------------------+--------+--------+
+                                  nongovernment, nonprofit  |      2 |      3 |      5
+                                                            |  18.18 |  60.00 |
+                                  --------------------------+--------+--------+
+                                  investor owned, for profit|      4 |      1 |      5
+                                                            |  36.36 |  20.00 |
+                                  --------------------------+--------+--------+
+                                  Total                           11        5       16
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    15
+
+                                                   The FREQ Procedure
+
+                                              Table of hosp_teach by los_c
+
+                                         hosp_teach     los_c
+
+                                         Frequency  |
+                                         Col Pct    |       0|       1|  Total
+                                         -----------+--------+--------+
+                                         teaching   |      5 |      4 |      9
+                                                    |  45.45 |  80.00 |
+                                         -----------+--------+--------+
+                                         nonteaching|      6 |      1 |      7
+                                                    |  54.55 |  20.00 |
+                                         -----------+--------+--------+
+                                         Total            11        5       16
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    16
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : hospN
+
+                                 N
+                      los_c    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     11    11     111.8181818      48.6966491      60.0000000     200.0000000
+
+                          1      5     5     140.0000000      44.1588043      80.0000000     200.0000000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    17
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : dshospid
+
+                                 N
+                      los_c    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     11    11    1003.0000000       1.8439089    1001.0000000    1006.0000000
+
+                          1      5     5    1003.2000000       1.7888544    1001.0000000    1005.0000000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    18
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : id
+
+                                 N
+                      los_c    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     11    11       8.7272727       4.8392336       1.0000000      16.0000000
+
+                          1      5     5       8.0000000       5.0990195       2.0000000      14.0000000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    19
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : age
+
+                                 N
+                      los_c    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     11    11      61.0909091       8.3000548      49.0000000      77.0000000
+
+                          1      5     5      69.6000000       3.0495901      66.0000000      74.0000000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    20
+
+                                                   The FREQ Procedure
+
+                                                Table of female by los_c
+
+                                          female     los_c
+
+                                          Frequency|
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          male     |      3 |      5 |      8
+                                                   |  27.27 | 100.00 |
+                                          ---------+--------+--------+
+                                          female   |      8 |      0 |      8
+                                                   |  72.73 |   0.00 |
+                                          ---------+--------+--------+
+                                          Total          11        5       16
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    21
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : los
+
+                                 N
+                      los_c    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     11    11       4.8181818       1.8340219       2.0000000       8.0000000
+
+                          1      5     5      11.4000000       2.3021729       9.0000000      15.0000000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    22
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : wcharlsum
+
+                                 N
+                      los_c    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     11    11       1.2727273       1.0090500       0.0000000       3.0000000
+
+                          1      5     5       3.8000000       0.8366600       3.0000000       5.0000000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    23
+
+                                                   The FREQ Procedure
+
+                                               Table of cm_obese by los_c
+
+                                         cm_obese     los_c
+
+                                         Frequency  |
+                                         Col Pct    |       0|       1|  Total
+                                         -----------+--------+--------+
+                                         not present|      9 |      0 |      9
+                                                    |  81.82 |   0.00 |
+                                         -----------+--------+--------+
+                                         present    |      2 |      5 |      7
+                                                    |  18.18 | 100.00 |
+                                         -----------+--------+--------+
+                                         Total            11        5       16
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    24
+
+                                                   The FREQ Procedure
+
+                                                 Table of pay1 by los_c
+
+                                       pay1             los_c
+
+                                       Frequency       |
+                                       Col Pct         |       0|       1|  Total
+                                       ----------------+--------+--------+
+                                       medicare        |      2 |      4 |      6
+                                                       |  18.18 |  80.00 |
+                                       ----------------+--------+--------+
+                                       medicaid        |      1 |      1 |      2
+                                                       |   9.09 |  20.00 |
+                                       ----------------+--------+--------+
+                                       private inc. HMO|      6 |      0 |      6
+                                                       |  54.55 |   0.00 |
+                                       ----------------+--------+--------+
+                                       self pay        |      1 |      0 |      1
+                                                       |   9.09 |   0.00 |
+                                       ----------------+--------+--------+
+                                       other           |      1 |      0 |      1
+                                                       |   9.09 |   0.00 |
+                                       ----------------+--------+--------+
+                                       Total                 11        5       16
+
+                                                   The Jenner System             05:13 Wednesday, December 2, 2026    25
+
+                                                   The FREQ Procedure
+
+                                                 Table of race by los_c
+
+                                  race                      los_c
+
+                                  Frequency                |
+                                  Col Pct                  |       0|       1|  Total
+                                  -------------------------+--------+--------+
+                                  white                    |      6 |      2 |      8
+                                                           |  54.55 |  40.00 |
+                                  -------------------------+--------+--------+
+                                  black                    |      1 |      2 |      3
+                                                           |   9.09 |  40.00 |
+                                  -------------------------+--------+--------+
+                                  hispanic                 |      1 |      1 |      2
+                                                           |   9.09 |  20.00 |
+                                  -------------------------+--------+--------+
+                                  asian or pacific islander|      1 |      0 |      1
+                                                           |   9.09 |   0.00 |
+                                  -------------------------+--------+--------+
+                                  native american          |      1 |      0 |      1
+                                                           |   9.09 |   0.00 |
+                                  -------------------------+--------+--------+
+                                  other                    |      1 |      0 |      1
+                                                           |   9.09 |   0.00 |
+                                  -------------------------+--------+--------+
+                                  Total                          11        5       16
+
